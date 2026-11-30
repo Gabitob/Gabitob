@@ -62,6 +62,8 @@
   <img alt="Gabitob-Typescript" height="30" width="40" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/typescript/typescript-original.svg"> <strong>--</strong>
   <img alt="Gabitob-Kotlin" height="30" width="40" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/kotlin/kotlin-original.svg"> <strong>--</strong>
   <img alt="Gabitob-Android" height="30" width="40" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/android/android-original.svg"> <strong>--</strong>
+  <img alt="Gabitob-Vue" height="30" width="40" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/vuejs/vuejs-original.svg"> <strong>--</strong>
+
 
 </div>
 
