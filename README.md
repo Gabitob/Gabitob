@@ -55,6 +55,7 @@
 
 
 <div align="center" style="display: inline-block;"><br>
+  <strong>--</strong>
   <img alt="Gabitob-Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"> <strong>--</strong>
   <img alt="Gabitob-Html" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg"> <strong>--</strong>
   <img alt="Gabitob-Css" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original-wordmark.svg"> <strong>--</strong>
@@ -63,6 +64,8 @@
   <img alt="Gabitob-Kotlin" height="30" width="40" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/kotlin/kotlin-original.svg"> <strong>--</strong>
   <img alt="Gabitob-Android" height="30" width="40" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/android/android-original.svg"> <strong>--</strong>
   <img alt="Gabitob-Vue" height="30" width="40" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/vuejs/vuejs-original.svg"> <strong>--</strong>
+  <img alt="Gabitob-React" height="30" width="40" src="https://github.com/devicons/devicon/blob/v2.17.0/icons/react/react-original.svg"> <strong>--</strong>
+
 
 
 </div>
