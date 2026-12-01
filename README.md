@@ -27,10 +27,9 @@
 * **NoSQL & BaaS:** Firebase (Firestore, Authentication, Cloud Storage)
 * **Modelagem & Administração:** DBeaver, pgAdmin 4, Modelagem de Esquemas e Otimização de Consultas
 
-
 ### 🚀 DevOps, Cloud & Inteligência Artificial
 * **Infraestrutura, CI/CD & Deploy:** Docker, Apache, Git, GitHub Actions, Render, Hostinger, GitHub Pages
-* **Engenharia de IA & LLMs:** Orquestração local e pipelines com Ollama, LM Studio, ComfyUI, Odysseus AI e Devin AI
+* **Engenharia de IA & LLMs:** Orquestração local de LLMs (Ollama, LM Studio), pipelines de IA generativa visual (ComfyUI, adaptação de workflows e modelos/LoRAs via Civitai) e agentes autônomos (Odysseus AI, Devin AI)
 * **Automação & Integrações:** n8n (workflows orientados a eventos) e desenvolvimento de Bots (Discord)
 
 
