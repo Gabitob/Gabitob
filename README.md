@@ -10,9 +10,10 @@
 
 ## 🛠️ Stack Tecnológica & Competências
 
+
 ### ⚙️ Back-End & Arquitetura de APIs
-* **Linguagens & Frameworks:** C# (.NET 10.0), ASP.NET Core Web API, PHP (Laravel), Node.js, Python, C++
-* **Ecossistema & Ferramentas:** Entity Framework Core, Composer, Artisan, CLI & Scripts de Automação
+* **Linguagens & Frameworks:** C# (.NET 10.0), ASP.NET Core Web API, PHP (Laravel, WordPress), Node.js, Python, C++
+* **Ecossistema & Ferramentas:** Entity Framework Core, Composer, Artisan, Laragon, Mailpit, CLI & Scripts de Automação
 * **Arquitetura & Padrões:** RESTful APIs, OpenAPI / Swagger, OpenSpec, Sistemas Distribuídos
 
 ### 💻 Front-End & Desenvolvimento Mobile
@@ -22,9 +23,10 @@
 * **Arquitetura & Fundamentos:** Single Page Applications (SPA), Design Responsivo, Gerenciamento de Estado Reativo
 
 ### 🗄️ Bancos de Dados & Persistência
-* **Relacionais (SQL):** PostgreSQL, MySQL, SQLite
+* **Relacionais (SQL):** PostgreSQL, MySQL, MariaDB, SQLite
 * **NoSQL & BaaS:** Firebase (Firestore, Authentication, Cloud Storage)
 * **Modelagem & Administração:** DBeaver, pgAdmin 4, Modelagem de Esquemas e Otimização de Consultas
+
 
 ### 🚀 DevOps, Cloud & Inteligência Artificial
 * **Infraestrutura, CI/CD & Deploy:** Docker, Apache, Git, GitHub Actions, Render, Hostinger, GitHub Pages
